@@ -11,7 +11,7 @@ Dit script voert een ruimtelijke interpolatie uit van statistische kentallen van
 ### Methode
 De interpolatie wordt uitgevoerd volgens Inverse Distance Weighting, met medeneming van barrières. Als barrières is gekozen voor de peilgebiedsgrenzen. Hiermee wordt voorkomen dat concentraties, vrachten of fracties van boezemwateren ten onrechte naar polderslootjes worden geïnterpoleerd of vice versa.
 
-### Randvoorwaarden
+### Invoer
 Het script gaat ervan uit dat de statistische kentallen bestaan uit percentielwaarden en dat die zijn opgeslagen in een SQLite-database, in de tabel genaamd WQPOINTSTATISTICS. Het resultaat van de interpolatie wordt weggeschreven naar de tabel WQPOLYGONSTATISTICS in dezelfde database.
 
 De structuur van WQPOINTSTATISTICS is:
@@ -25,6 +25,8 @@ De structuur van WQPOINTSTATISTICS is:
 * LAT (REAL): Latitude van de locatie, ten behoeve van plotten op webkaarten
 * PERCENTILE (REAL): percentiel (tussen 0 en 1)
 * DATAVALUE (REAL): de concentratiewaarde behorende bij het onderhavige percentiel
+
+Verder heeft het script een shapefile nodig, bestaande uit polygonen. Deze shapefile vertegenwoordigt de watervlakken in het beheergebied. Het script zal ruimtelijk interpoleren naar deze watervlakken en de resultaten wegschrijven naar de database.
 
 ### Overig
 Om de tabel WQPOINTSTATISTICS te vullen met data uit SOBEK verwijzen we naar het programma Hydrotoolbox (Hydroconsult) wat dit kan doen.
