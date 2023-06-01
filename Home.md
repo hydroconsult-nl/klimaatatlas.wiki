@@ -1,4 +1,4 @@
-# Inleiding
+# Inleiding Klimaatatlas
 Deze Wiki beschrijft de werking van het software-instrumentarium wat door het Hoogheemraadschap van Rijnland wordt ontwikkeld om te identificeren welke regio's en locaties in het beheergebied gevoelig zijn voor slechte waterkwaliteit. Denk hierbij aan het risico op drijflagen, botulisme of eutrofiëring in het algemeen.
 
 # Toepassing
