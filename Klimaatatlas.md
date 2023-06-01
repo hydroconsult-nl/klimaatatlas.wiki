@@ -15,5 +15,6 @@ Bij de ontwikkeling zijn betrokken:
 * Brous Ernst (Hoogheemraadschap; ecoloog en specialist GIS)
 * Jasperien de Weert (Hoogheemraadschap; product owner)
 * Erik van der Meer (Hoogheemraadschap; opdrachtgever)
+* Marchel van Duin (Hoogheemraadschap; adviseur waterkwaliteit)
 
 Laatste update: 1 juni 2023
