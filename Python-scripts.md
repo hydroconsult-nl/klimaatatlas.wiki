@@ -3,6 +3,33 @@ De klimaatatlas bestaat voor een groot gedeelte uit Python-scripts waarmee meet-
 
 # Scripts
 
+## [waterquality_assessment.py](https://github.com/SiebeBosch/klimaatatlas/blob/main/Backend/Python/waterquality_assessment.py)
+
+### Omschrijving
+Dit is het belangrijkste script van de klimaatatlas. Het beoordeelt waterkwaliteitsparameters samen met informatie over het watersysteem en het klimaat en produceert een afgewogen kwaliteitsoordeel voor ieder watervlak. Om te komen tot dit kwaliteitsoordeel maakt het script gebruik van validatieregels. Als een watervlak niet voldoet aan de voorwaarden uit een bepaalde regel, volgt een aantal punten aftrek op het 'rapportcijfer'. Het eindcijfer én de totstandkoming daarvan worden weggeschreven naar de shapefile met watervlakken en kunnen verder in het proces worden gebruikt om interactieve en visuele weergaven te maken.
+
+### Methode
+Het script leest een JSON-bestand in. In dit bestand zijn gespecificeerd:
+* De gegevensbronnen (polygonen-shapefile voor de watervlakken en een SQLite-database voor de waterkwaliteitsparameters)
+* De validatieregels
+
+Het script doorloopt vervolgens alle scenario's zoals opgegeven in het JSON-bestand en berekent het kwaliteitsoordeel voor ieder watervlak. Het resultaat schrijft hij terug naar de polygonen-shapefile.
+
+### Invoer
+* Een JSON-bestand voor de configuratie is sowieso nodig. [Hier](https://github.com/SiebeBosch/klimaatatlas/blob/main/rekenregels/20230530_rekenregels.json) vindt u een voorbeeld. 
+* Het script gaat ervan uit dat er een polygonen-shapefile is die de watervlakken vertegenwoordigt. 
+* Daarnaast moet er een SQLite-database zijn die de statistische waterkwaliteitskentallen per watervlak bevat.
+
+De structuur en naam van de tabel met waterkwaliteits-kentallen is vrij in te vullen omdat de namen van de velden in de JSON kunnen worden gespecificeerd. Wij hanteren in het project een tabel genaamd WQPOLYGONSTATISTICS, met de volgende velden:
+
+* DATASOURCE (TEXT): herkomst van de gegevens, bijv. interpolatie
+* SCENARIO (TEXT): naam van het (klimaat)scenario, bijv. 2014
+* LOCATIONID (TEXT): optioneel, naam van de locatie
+* SUBSTANCE (TEXT): naam van de chemische stof of fractie
+* PERCENTILE (NUMERIC): percentielwaarde (tussen 0 en 100)
+* DATAVALUE (REAL): waarde die hoort bij de onderhavige percentielwaarde
+* FEATUREIDX (INTEGER): indexnummer van de bijbehorende shape uit de shapefile 
+
 ## [sobek_statistics_to_polygons.py](https://github.com/SiebeBosch/klimaatatlas/blob/main/Backend/Python/sobek_statistics_to_polygons.py)
 
 ### Omschrijving
