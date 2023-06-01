@@ -1,6 +1,10 @@
 # Introductie
 De klimaatatlas bestaat voor een groot gedeelte uit Python-scripts waarmee meet- en modelgegevens over waterkwaliteit, dimensies van watergangen en informatie over klimaat worden verwerkt tot een uiteindelijke kaart met kwaliteitsoordeel. Deze pagina geeft een overzicht van de diverse scripts, wat deze doen en welke input ze verlangen.
 
+De volgende relevante scripts werken we onderstaand uit:
+* waterquality_assessment.py - beoordeelt watervlakken op basis van waterkwaliteitsstatistieken, afmetingen van watergangen en klimaat
+* sobek_statistics_to_polygons.py - voert een ruimtelijke interpolatie uit van waterkwaliteitsstatistieken op puntlocaties naar watervlakken
+
 # Scripts
 
 ## [waterquality_assessment.py](https://github.com/SiebeBosch/klimaatatlas/blob/main/Backend/Python/waterquality_assessment.py)
