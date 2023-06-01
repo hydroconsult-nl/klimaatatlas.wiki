@@ -9,7 +9,7 @@ De klimaatatlas bestaat voor een groot gedeelte uit Python-scripts waarmee meet-
 Dit script voert een ruimtelijke interpolatie uit van statistische kentallen van waterkwaliteitsparameters op puntlocaties. Deze parameters kunnen zijn afgeleid uit een SOBEK-simulatie, maar het kunnen ook meetgegevens uit bijv. de ZICHT-database zijn.
 
 ### Methode
-De interpolatie wordt uitgevoerd volgens Inverse Distance Weighting, met medeneming van barrières. Als barrières is gekozen voor de peilgebiedsgrenzen. Hiermee wordt voorkomen dat concentraties, vrachten of fracties van boezemwateren ten onrechte naar polderslootjes worden geïnterpoleerd.
+De interpolatie wordt uitgevoerd volgens Inverse Distance Weighting, met medeneming van barrières. Als barrières is gekozen voor de peilgebiedsgrenzen. Hiermee wordt voorkomen dat concentraties, vrachten of fracties van boezemwateren ten onrechte naar polderslootjes worden geïnterpoleerd of vice versa.
 
 ### Randvoorwaarden
 Het script gaat ervan uit dat de statistische kentallen bestaan uit percentielwaarden en dat die zijn opgeslagen in een SQLite-database, in de tabel genaamd WQPOINTSTATISTICS. Het resultaat van de interpolatie wordt weggeschreven naar de tabel WQPOLYGONSTATISTICS in dezelfde database.
