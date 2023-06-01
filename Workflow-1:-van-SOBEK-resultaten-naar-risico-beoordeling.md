@@ -7,8 +7,18 @@ De eerste workflow behelst het ruimtelijk interpoleren van modelresultaten uit S
 We exporteren allereerst percentielwaarden van stoffenconcentraties naar een SQLite-database. Dit doen we met het programma HydroToolbox van Hydroconsult.
 
 ![image](https://github.com/SiebeBosch/klimaatatlas/assets/9431285/f0d2b7f3-c010-4144-95f5-6d5649f6bf39)
-
 _Statistische kentallen van stoffenconcentraties uit SOBEK exporteren naar SQLite met HydroToolbox._
+
+![image](https://github.com/SiebeBosch/klimaatatlas/assets/9431285/eb9bc274-8d02-4e63-bbb1-a9ecec6fd755)
+_Statistische kentallen zoals weggeschreven naar de database._
+
+## Stap 2: ruimtelijk interpoleren van de statistische kentallen
+De volgende stap in deze workflow is om deze statistische kentallen voor puntlocaties, zoals vastgelegd in de database ruimtelijk te interpoleren. Dit doen we met het opensource Python-script sobek_statistics_to_polygons_within_peilgebied.py; te vinden in deze GIT-repository.
+
+Dit script voert een ruimtelijke interpolatie uit van de opgegeven percentielen en stoffen met de IDW-methode (Inverse Distance Weighting). Bij het interpoleren houdt het script rekening met de aanwezigheid van peilgebiedsgrenzen.
+
+Het resultaat van deze stap wordt weggeschreven naar de database in de tabel WQPOLYGONSTATISTICS.
+
 
 
 
