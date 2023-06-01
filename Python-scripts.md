@@ -4,10 +4,14 @@ De klimaatatlas bestaat voor een groot gedeelte uit Python-scripts waarmee meet-
 # Scripts
 
 ## [sobek_statistics_to_polygons.py](https://github.com/SiebeBosch/klimaatatlas/blob/main/Backend/Python/sobek_statistics_to_polygons.py)
+
+### Omschrijving
 Dit script voert een ruimtelijke interpolatie uit van statistische kentallen van waterkwaliteitsparameters op puntlocaties. Deze parameters kunnen zijn afgeleid uit een SOBEK-simulatie, maar het kunnen ook meetgegevens uit bijv. de ZICHT-database zijn.
 
+### Methode
 De interpolatie wordt uitgevoerd volgens Inverse Distance Weighting, met medeneming van barrières. Als barrières is gekozen voor de peilgebiedsgrenzen. Hiermee wordt voorkomen dat concentraties, vrachten of fracties van boezemwateren ten onrechte naar polderslootjes worden geïnterpoleerd.
 
+### Randvoorwaarden
 Het script gaat ervan uit dat de statistische kentallen bestaan uit percentielwaarden en dat die zijn opgeslagen in een SQLite-database, in de tabel genaamd WQPOINTSTATISTICS. Het resultaat van de interpolatie wordt weggeschreven naar de tabel WQPOLYGONSTATISTICS in dezelfde database.
 
 De structuur van WQPOINTSTATISTICS is:
@@ -22,5 +26,6 @@ De structuur van WQPOINTSTATISTICS is:
 * PERCENTILE (REAL): percentiel (tussen 0 en 1)
 * DATAVALUE (REAL): de concentratiewaarde behorende bij het onderhavige percentiel
 
+### Overig
 Om de tabel WQPOINTSTATISTICS te vullen met data uit SOBEK verwijzen we naar het programma Hydrotoolbox (Hydroconsult) wat dit kan doen.
 
