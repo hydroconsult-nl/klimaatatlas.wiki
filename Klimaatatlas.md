@@ -7,7 +7,7 @@ Dit instrumentarium kan worden gebruikt om in te schatten wat de impact is van k
 De software bestaat uit een verzameling aan tools en scripts. In deze Wiki zullen we de werking ervan uitleggen en een aantal workflows uitwerken waarmee het risico op slechte waterkwaliteit in kaart kan worden gebracht.
 
 # Team
-Bij de ontwikkeling waren betrokken:
+Bij de ontwikkeling zijn betrokken:
 * Jorrit Timmers (Hoogheemraadschap; projectleider)
 * Bruce Michielsen (Hoogheemraadschap; inhoudelijk specialist waterkwaliteit)
 * Siebe Bosch (Hydroconsult; specialist modellering en ontwikkelaar software)
