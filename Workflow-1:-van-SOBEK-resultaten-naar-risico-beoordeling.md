@@ -13,7 +13,7 @@ _Statistische kentallen van stoffenconcentraties uit SOBEK exporteren naar SQLit
 _Statistische kentallen zoals weggeschreven naar de database._
 
 ## Stap 2: ruimtelijk interpoleren van de statistische kentallen
-De volgende stap in deze workflow is om deze statistische kentallen voor puntlocaties, zoals vastgelegd in de database ruimtelijk te interpoleren. Dit doen we met het opensource Python-script sobek_statistics_to_polygons_within_peilgebied.py; te vinden in deze GIT-repository.
+De volgende stap in deze workflow is om deze statistische kentallen voor puntlocaties, zoals vastgelegd in de database ruimtelijk te interpoleren. Dit doen we met het opensource Python-script [sobek_statistics_to_polygons_within_peilgebied.py](https://github.com/SiebeBosch/klimaatatlas/blob/main/Backend/Python/sobek_statistics_to_polygons_within_peilgebied.py); te vinden in deze GIT-repository.
 
 Dit script voert een ruimtelijke interpolatie uit van de opgegeven percentielen en stoffen met de IDW-methode (Inverse Distance Weighting). Bij het interpoleren houdt het script rekening met de aanwezigheid van peilgebiedsgrenzen.
 
