@@ -1,7 +1,7 @@
 # Scripts
 
 ## Introductie
-De klimaatatlas bestaat grotendeels uit Python-scripts waarmee meet- en modelgegevens over waterkwaliteit, dimensies van watergangen en informatie over klimaat worden verwerkt tot een uiteindelijke kaart met kwaliteitsoordeel. Op deze pagina geven we een overzicht van de diverse scripts en wat deze doen.
+De klimaatatlas bestaat voor een groot gedeelte uit Python-scripts waarmee meet- en modelgegevens over waterkwaliteit, dimensies van watergangen en informatie over klimaat worden verwerkt tot een uiteindelijke kaart met kwaliteitsoordeel. Op deze pagina geven we een overzicht van de diverse scripts en wat deze doen.
 
 ## [sobek_statistics_to_polygons.py](https://github.com/SiebeBosch/klimaatatlas/blob/main/Backend/Python/sobek_statistics_to_polygons.py)
 Dit script voert een ruimtelijke interpolatie uit van statistische kentallen van waterkwaliteitsparameters op puntlocaties. Deze parameters kunnen zijn afgeleid uit een SOBEK-simulatie, maar het kunnen ook meetgegevens uit bijv. de ZICHT-database zijn.
