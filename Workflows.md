@@ -1,4 +1,4 @@
-# Workflow 1
+# Workflow 1: van SOBEK naar risicobeoordeling
 
 ## Introductie
 De eerste workflow behelst het ruimtelijk interpoleren van modelresultaten uit SOBEK. Aan de hand van rekenregels waarin onder andere ook gebruik wordt gemaakt van kentallen van de watergangen (doodlopend, waterdiepte) en daaruit afgeleide temperatuurprofielen komen we uiteindelijk tot een eindoordeel per watervlak.
