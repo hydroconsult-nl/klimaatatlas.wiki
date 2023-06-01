@@ -29,5 +29,5 @@ De structuur van WQPOINTSTATISTICS is:
 Verder heeft het script een shapefile nodig, bestaande uit polygonen. Deze shapefile vertegenwoordigt de watervlakken in het beheergebied. Het script zal ruimtelijk interpoleren naar deze watervlakken en de resultaten wegschrijven naar de database.
 
 ### Overig
-Om de tabel WQPOINTSTATISTICS te vullen met data uit SOBEK verwijzen we naar het programma [HydroToolbox](https://www.sobek.tools/category/sbkutils/)(Hydroconsult) wat dit kan doen.
+Om de tabel WQPOINTSTATISTICS te vullen met data uit SOBEK verwijzen we naar het programma [HydroToolbox](https://www.sobek.tools/category/sbkutils/)(Hydroconsult)  wat dit kan doen.
 
