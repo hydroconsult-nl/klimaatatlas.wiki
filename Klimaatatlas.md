@@ -16,4 +16,4 @@ Bij de ontwikkeling zijn betrokken:
 * Jasperien de Weert (Hoogheemraadschap; product owner)
 * Erik van der Meer (Hoogheemraadschap; opdrachtgever)
 
-Laatse update: 1 juni 2023
+Laatste update: 1 juni 2023
