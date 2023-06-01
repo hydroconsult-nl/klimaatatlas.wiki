@@ -1,5 +1,5 @@
 # Inleiding
-Deze Wiki beschrijft de werking van het software-instrumentarium wat door het Hoogheemraadschap van Rijnland werd ontwikkeld om te identificeren welke regio's en locaties in het beheergebied gevoelig zijn voor slechte waterkwaliteit. Denk hierbij aan het risico op drijflagen, botulisme of eutrofiëring in zijn algemeenheid.
+Deze Wiki beschrijft de werking van het software-instrumentarium wat door het Hoogheemraadschap van Rijnland wordt ontwikkeld om te identificeren welke regio's en locaties in het beheergebied gevoelig zijn voor slechte waterkwaliteit. Denk hierbij aan het risico op drijflagen, botulisme of eutrofiëring in zijn algemeenheid.
 
 # Toepassing
 Dit instrumentarium kan worden gebruikt om in te schatten wat de impact is van klimaatverandering, maar ook om bij ingrepen in het watersysteem, bijvoorbeeld door nieuwbouwprojecten, te bepalen of aanvullende maatregelen nodig zijn om een goede waterkwaliteit te kunnen (blijven) garanderen. In die zin sorteert het hoogheemraadschap hiermee voor op De Nieuwe Omgevingswet, die op 1 januari 2024 ingaat.
