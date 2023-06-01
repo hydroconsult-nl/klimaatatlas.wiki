@@ -1,7 +1,7 @@
 # Menu
 * [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+* [Python-scripts][Python-scripts]
+* [Conceptuele modellen][Conceptuele modellen]
 
 [home]: https://github.com/SiebeBosch/klimaatatlas/wiki
 [Python-scripts]: https://github.com/SiebeBosch/klimaatatlas/wiki/Python-scripts
