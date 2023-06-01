@@ -19,6 +19,13 @@ Dit script voert een ruimtelijke interpolatie uit van de opgegeven percentielen 
 
 Het resultaat van deze stap wordt weggeschreven naar de database in de tabel WQPOLYGONSTATISTICS.
 
+## Stap 3: uitvoeren van rekenregels
+Nu we op het detailniveau van watervlakken de beschikking hebben over (ruimtelijk geïnterpoleerde) concentratiewaarden kunnen we rekenregels gaan toepassen. Dit doen we met het [waterquality_assessment.py](https://github.com/SiebeBosch/klimaatatlas/blob/main/Backend/Python/waterquality_assessment.py).
+
+Het script laadt een JSON-bestand in waarin we de te gebruiken datasets en rekenregels configureren. Vervolgens doorloopt het script voor ieder watervlak en scenario de bijbehorende rekenregels.
+
+De rekenregels beoordelen in hoeverre een watervlak aan bepaalde criteria voldoet. Is bijvoorbeeld de concentratie stikstof te hoog, dan krijgt het watervlak een of meer punten aftrek op het rapportcijfer. Ook kan in de rekenregels worden vastgelegd dat bijvoorbeeld doodlopende of ondiepe watergangen gevoeliger zijn voor slechte waterkwaliteit. Op die manier komt een ruimtelijk divers beeld tot stand. Het resultaat wordt weggeschreven naar de shapefile met watervlakken.
+
 
 
 
