@@ -28,6 +28,9 @@ Het script laadt een JSON-bestand in waarin we de te gebruiken datasets en reken
 
 De rekenregels beoordelen in hoeverre een watervlak aan bepaalde criteria voldoet. Is bijvoorbeeld de concentratie stikstof te hoog, dan krijgt het watervlak een of meer punten aftrek op het rapportcijfer. Ook kan in de rekenregels worden vastgelegd dat bijvoorbeeld doodlopende of ondiepe watergangen gevoeliger zijn voor slechte waterkwaliteit. Op die manier komt een ruimtelijk divers beeld tot stand. Het resultaat wordt weggeschreven naar de shapefile met watervlakken.
 
+[Hier](https://github.com/SiebeBosch/klimaatatlas/blob/main/rekenregels/20230530_rekenregels.json) een voorbeeld van een JSON-configuratie met verwijzingen naar datasets en rekenregels. 
+
+
 
 
 
