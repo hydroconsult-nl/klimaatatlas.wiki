@@ -1,4 +1,13 @@
 Hier bespreken we de diverse maatlatten die de basiscomponenten vormen voor het beoordelen van risico op slechte waterkwaliteit.
+Het risico op een bepaalde vorm van slechte waterkwaliteit leggen we vast in de vorm van een weging over de verschillende componenten.
+
+Bijvoorbeeld:
+* risico_kroos = (1 * doodlopendheid + 1 * 2 * zevendaagse_overschrijdingstemperatuur) / 3
+
+In dit voorbeeld heeft de watertemperatuur een wegingsfactor van 2 en de doodlopendheid een factor van 1.
+Omdat iedere maatlat tussen 0 en 1 scoort krijgt ook het risico een waarde tussen 0 en 1:
+* 0 definiëren we als laag risico en
+* 1 definiëren we als hoog risico
 
 # Watertemperatuur
 De watertemperatuur is een van de belangrijkste factoren bij het risico op slechte waterkwaliteit.
