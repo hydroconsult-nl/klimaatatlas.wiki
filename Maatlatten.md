@@ -32,7 +32,7 @@ De hieruit voortvloeiende temperatuur kunnen we beoordelen aan de hand van de vo
 
 ![image](https://github.com/SiebeBosch/klimaatatlas/assets/9431285/ec6540fe-b958-416d-a8a9-3b31aa66b1f3)
 
-Het resultaat verwerken we in de maatlat 'temperatuur voor kroos':
+Het resultaat verwerken we in de maatlat 'temperatuur voor kroos'. Te oordelen aan de grafiek ligt het groei-optimum voor kroos zo rond de 28 graden. Daarom krijgt de temperatuur van 28 graden in de maatlat de waarde 1 toegekend. Onder de 15 graden stopt de groei. Daarom krijgt de temperatuur van 15 graden de waarde 0 toegekend. Ook boven de 28 graden loopt de groei weer terug. Daarom krijgt ook de waarde 35 graden de waarde 0. Tussen deze drie waarden in wordt in de maatlat lineair geïnterpoleerd.
 
 
 
