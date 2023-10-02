@@ -12,8 +12,8 @@ Dit resulteerde in de volgende formule:
 ![image](https://github.com/SiebeBosch/klimaatatlas/assets/9431285/22fe675b-9ad5-4d59-8296-15f4af68af25)
 
 Waarin:
-x = waterdiepte (m)
-y = temperatuur die gemiddeld ééns per jaar gedurende 7 aaneengesloten dagen wordt overschreden.
+* x = waterdiepte (m)
+* y = temperatuur die gemiddeld ééns per jaar gedurende 7 aaneengesloten dagen wordt overschreden.
 
 De hieruit voortvloeiende temperatuur kunnen we beoordelen aan de hand van de volgende groeicurve voor kroos:
 
