@@ -19,7 +19,10 @@ Als temperatuurindicator voor Kroos is door Bruce Michielsen een basistemperatuu
 
 Dit resulteerde in de volgende formule:
 
-![image](https://github.com/SiebeBosch/klimaatatlas/assets/9431285/22fe675b-9ad5-4d59-8296-15f4af68af25)
+* ![image](https://github.com/SiebeBosch/klimaatatlas/assets/9431285/22fe675b-9ad5-4d59-8296-15f4af68af25) (klimaatscenario 2014)
+* ![image](https://github.com/SiebeBosch/klimaatatlas/assets/9431285/6111da6b-1c19-4034-9a4d-62978c8c9dd5) (klimaatscenario 2085)
+
+(voor scenario 2085 hebben wij pragmatisch 3.7 graden opgeteld bij de gehele reeks; gebaseerd op de prognoses van KNMI voor de luchttemperatuur)
 
 Waarin:
 * x = waterdiepte (m)
