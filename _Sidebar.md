@@ -1,8 +1,7 @@
 # Menu
   1. [Home][home]
   2. [Voorbewerking][Voorbewerking]
-  3. [Berekeningen][Berekeningen]
-  4. [Risico-indicatoren][Risico-indicatoren]
+  3. [Risico-indicatoren][Risico-indicatoren]
      * [Kroos][Kroos]
      * [Algen][Algen]
 
