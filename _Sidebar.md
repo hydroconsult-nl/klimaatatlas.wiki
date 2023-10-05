@@ -3,7 +3,6 @@
   2. [Voorbewerking][Voorbewerking]
   3. [Risico-indicatoren][Risico-indicatoren]
      * [Kroos][Kroos]
-     * [Algen][Algen]
 
 [home]: https://github.com/SiebeBosch/klimaatatlas/wiki
 [Voorbewerking]: https://github.com/SiebeBosch/klimaatatlas/wiki/Voorbewerking
