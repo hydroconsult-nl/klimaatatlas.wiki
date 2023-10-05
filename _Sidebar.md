@@ -4,7 +4,7 @@
 * [Conceptuele modellen][Conceptuele modellen]
 * [Workflows][Workflows]
 * [Maatlatten][Maatlatten]
-* [Risico-indicatoren][Risicoindicatoren]
+* [Risicoindicatoren][Risicoindicatoren]
 
 [home]: https://github.com/SiebeBosch/klimaatatlas/wiki
 [Python-scripts]: https://github.com/SiebeBosch/klimaatatlas/wiki/Python-scripts
