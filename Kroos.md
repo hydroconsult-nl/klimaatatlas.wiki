@@ -3,6 +3,7 @@ Het risico op kroos berekenen we op basis van de volgende maatlatten:
 
 * Watertemperatuur
 * Doodlopendheid
+* Breedte
 
 ## Watertemperatuur
 Kroos groeit bij watertemperaturen tussen de 15 en 35 graden Celcius. De groeisnelheid is het grootst bij 27 graden. In de maatlat hebben we daarom waarde 0 (geen risico) toegekend aan de temperaturen 15 en 35 graden en waarde 1 (hoog risico) aan 27 graden. Daartussenin worden lineair geïnterpoleerd.
@@ -23,5 +24,10 @@ CASE WHEN "type_water" = 'diep meer' THEN 23.18965607 WHEN "type_water" = 'Ondie
 Voor klimaatscenario 2085 zijn we uitgegaan van een stijging van de temperatuur met 3.5 graden. De formule in QGis wordt dan:
 CASE WHEN "type_water" = 'diep meer' THEN 26.48965607 WHEN "type_water" = 'Ondiep meer' THEN 26.48965607 WHEN "type_water" = 'kanaal' THEN 27.08543091 WHEN "type_water" = 'vaart' THEN 27.08543091 ELSE -1.4841 *  "WATERDIEPT" + 29.073 END 
 
+## Doodlopendheid
+Doodlopendheid is een discrete classificatie (ja/nee). Door Frank van Schaik is in de watervlakkenkaart voor ieder watervlak vastgelegd of het doodlopend is. Bij doodlopende watergangen achten we het risico op kroos hoog (waarde 1) en bij niet-doodlopende laag (waarde 0).
+
+## Breedte
+Smalle watergangen hebben een groter risico op kroos. In de maatlat hebben wij 5m als ondergrens genomen. Bij breedtes tot 5 m krijgt de maatlat 'breedte' een waarde van 1 (maximaal risico) toegekend. Bij breedtes vanaf 15 m wordt dit 0. Ertussenin wordt lineair geïnterpoleerd.
 
 
