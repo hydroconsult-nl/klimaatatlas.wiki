@@ -1,7 +1,6 @@
 # Menu
   1. [Home][home]
-  2. [Voorbewerking][Voorbewerking]
-     * [Python-scripts][Python-scripts]
+  2. [Python-scripts][Python-scripts]
   3. [Berekeningen][Berekeningen]
   4. [Risico-indicatoren][Risico-indicatoren]
      * [Kroos][Kroos]
