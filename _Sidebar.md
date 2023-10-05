@@ -1,16 +1,9 @@
-### Heading
-  1. Foo
-  2. Bar
-     * Baz
-     * Qux
-
-
 # Menu
-* [Home][home]
-* [Python-scripts][Python-scripts]
-* [Risico-indicatoren][Risico-indicatoren]
-* [Kroos](Kroos}
-** [Maatlatten][Maatlatten]
+  1. [Home][home]
+  2. [Python-scripts][Python-scripts]
+  3. [Risico-indicatoren][Risico-indicatoren]
+     * [Kroos][Kroos]
+     * [Algen][Algen]
 
 [home]: https://github.com/SiebeBosch/klimaatatlas/wiki
 [Python-scripts]: https://github.com/SiebeBosch/klimaatatlas/wiki/Python-scripts
