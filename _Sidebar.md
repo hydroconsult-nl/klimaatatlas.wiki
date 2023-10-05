@@ -1,10 +1,8 @@
 # Menu
 * [Home][home]
 * [Python-scripts][Python-scripts]
-* [Conceptuele modellen][Conceptuele modellen]
-* [Workflows][Workflows]
-* [Maatlatten][Maatlatten]
 * [Risico-indicatoren][Risico-indicatoren]
+** [Maatlatten][Maatlatten]
 
 [home]: https://github.com/SiebeBosch/klimaatatlas/wiki
 [Python-scripts]: https://github.com/SiebeBosch/klimaatatlas/wiki/Python-scripts
