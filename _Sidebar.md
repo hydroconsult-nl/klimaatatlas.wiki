@@ -2,6 +2,7 @@
 * [Home][home]
 * [Python-scripts][Python-scripts]
 * [Risico-indicatoren][Risico-indicatoren]
+- [Kroos](Kroos}
 ** [Maatlatten][Maatlatten]
 
 [home]: https://github.com/SiebeBosch/klimaatatlas/wiki
