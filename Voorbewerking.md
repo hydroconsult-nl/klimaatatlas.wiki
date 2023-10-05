@@ -1,7 +1,6 @@
 # Introductie
-De klimaatatlas bestaat voor een groot gedeelte uit Python-scripts.
+De klimaatatlas bestaat voor een groot gedeelte uit Python-scripts. Met deze scripts bewerken we diverse gegeven vóór om de uitkomsten ervan op te kunnen nemen als maatlatten in de watervlakkenkaart:
 
-Met deze scripts bewerken we diverse gegeven vóór om de uitkomsten op te nemen als maatlatten in de watervlakkenkaart:
 * meet- en modelgegevens over waterkwaliteit
 * dimensies van watergangen 
 * informatie over klimaat
