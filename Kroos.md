@@ -20,5 +20,8 @@ Dit betreft dus de temperatuur die gemiddeld ééns per jaar gedurende een hele 
 We hebben de temperatuurwaarde toegekend aan de shapefile met watervlakken met behulp van de formule-editor in QGis. De volgende formule pasten we toe:
 CASE WHEN "type_water" = 'diep meer' THEN 23.18965607 WHEN "type_water" = 'Ondiep meer' THEN 23.18965607 WHEN "type_water" = 'kanaal' THEN 23.58543091 WHEN "type_water" = 'vaart' THEN 23.58543091 ELSE -1.4841 *  "WATERDIEPT" + 25.373 END 
 
+Voor klimaatscenario 2085 zijn we uitgegaan van een stijging van de temperatuur met 3.5 graden. De formule in QGis wordt dan:
+CASE WHEN "type_water" = 'diep meer' THEN 26.48965607 WHEN "type_water" = 'Ondiep meer' THEN 26.48965607 WHEN "type_water" = 'kanaal' THEN 27.08543091 WHEN "type_water" = 'vaart' THEN 27.08543091 ELSE -1.4841 *  "WATERDIEPT" + 29.073 END 
+
 
 
