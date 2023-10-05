@@ -3,6 +3,7 @@
   2. [Voorbewerking][Voorbewerking]
   3. [Risico-indicatoren][Risico-indicatoren]
      * [Kroos][Kroos]
+        - [Watertemperatuur][Watertemperatuur]
 
 [home]: https://github.com/SiebeBosch/klimaatatlas/wiki
 [Voorbewerking]: https://github.com/SiebeBosch/klimaatatlas/wiki/Voorbewerking
