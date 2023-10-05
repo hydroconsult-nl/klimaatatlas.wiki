@@ -5,7 +5,7 @@ Het risico op kroos berekenen we op basis van de volgende maatlatten:
 * Doodlopendheid
 
 ## Watertemperatuur
-Kroos groeit bij watertemperaturen tussen de 15 en 35 graden Celcius. De groeisnelheid is maximaal bij 27 graden. In de maatlat hebben we daarom waarde 0 (geen risico) toegekend aan de temperaturen 15 en 35 graden en waarde 1 (hoog risico) aan 27 graden. Daartussenin worden lineair geïnterpoleerd.
+Kroos groeit bij watertemperaturen tussen de 15 en 35 graden Celcius. De groeisnelheid is het grootst bij 27 graden. In de maatlat hebben we daarom waarde 0 (geen risico) toegekend aan de temperaturen 15 en 35 graden en waarde 1 (hoog risico) aan 27 graden. Daartussenin worden lineair geïnterpoleerd.
 
 Als representant voor de temperatuur hebben we gekozen voor de _watertemperatuur die gemiddeld ééns per jaar gedurende een hele week wordt overschreden_.
 
