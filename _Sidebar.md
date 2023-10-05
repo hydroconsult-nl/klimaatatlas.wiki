@@ -11,3 +11,4 @@
 [Workflows]: https://github.com/SiebeBosch/klimaatatlas/wiki/Workflows
 [Maatlatten]: https://github.com/SiebeBosch/klimaatatlas/wiki/Maatlatten
 [Risico-indicatoren]: https://github.com/SiebeBosch/klimaatatlas/wiki/Risico-indicatoren
+[Kroos]: https://github.com/SiebeBosch/klimaatatlas/wiki/Kroos
