@@ -3,6 +3,7 @@
   2. [Voorbewerking][Voorbewerking]
   3. [Risico-indicatoren][Risico-indicatoren]
      * [Kroos][Kroos]
+     * [Zuurstofloosheid][Zuurstofloosheid]
 
 [home]: https://github.com/SiebeBosch/klimaatatlas/wiki
 [Voorbewerking]: https://github.com/SiebeBosch/klimaatatlas/wiki/Voorbewerking
@@ -11,3 +12,4 @@
 [Maatlatten]: https://github.com/SiebeBosch/klimaatatlas/wiki/Maatlatten
 [Risico-indicatoren]: https://github.com/SiebeBosch/klimaatatlas/wiki/Risico-indicatoren
 [Kroos]: https://github.com/SiebeBosch/klimaatatlas/wiki/Kroos
+[Zuurstofloosheid]: https://github.com/SiebeBosch/klimaatatlas/wiki/Zuurstofloosheid
