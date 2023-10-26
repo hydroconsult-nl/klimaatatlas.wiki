@@ -28,16 +28,13 @@ De GeoPackage zal een laag met polygonen (watervlakken en/of peilgebieden) bevat
 
 ## Klimaatgegevens
 
-Een van de belangrijkste factoren bij de totstandkoming van slechte waterkwaliteit is de watertemperatuur. Omdat die temperatuur sterk gerelateerd is aan de luchttemperatuur hebben we de volgende rekenregels ontwikkeld:
+Een van de belangrijkste factoren bij de totstandkoming van slechte waterkwaliteit is de watertemperatuur. Omdat die sterk gerelateerd is aan de luchttemperatuur hebben we de volgende rekenregels ontwikkeld. Als representant voor de watertemperatuur hebben kozen we de watertemperatuur die gemiddeld ééns per jaar gedurende een _hele week_ wordt overschreden.
 
-Als representant voor de temperatuur hebben we gekozen voor de watertemperatuur die gemiddeld ééns per jaar gedurende een hele week wordt overschreden.
+We kwamen tot de volgende toewijzing van de representatieve temperatuur van ieder waterlichaam:
 
-Om deze maatlat te kunnen invullen was het vervolgens nog nodig om de watertemperatuur te kunnen inschatten. Deze analyse is uitgevoerd door Bruce Michielsen. Hij komt tot de volgende toewijzing van de representatieve temperatuur van ieder waterlichaam:
-
-Meren en plassen: 23.19 graden celcius. Deze waarde is afgeleid uit een temperatuurreeks.
-Vaarten en kanalen: 23.59 graden celcius. Ook deze waarde is afgeleid uit een temperatuurreeks.
-Sloten: -1.4841 * waterdiepte + 25.373
-Dit betreft dus de temperatuur die gemiddeld ééns per jaar gedurende een hele week wordt overschreden.
+* Meren en plassen: 23.19 graden celcius. Deze waarde is afgeleid uit een temperatuurreeks.
+* Vaarten en kanalen: 23.59 graden celcius. Ook deze waarde is afgeleid uit een temperatuurreeks.
+* Sloten: -1.4841 * waterdiepte + 25.373
 
 Voor het klimaatscenario 2085 hebben we eenvoudigweg 3.5 graad opgeteld bij de hierboven vermelde waarden en functies.
 
