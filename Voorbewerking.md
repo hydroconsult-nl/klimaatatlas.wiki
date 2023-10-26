@@ -26,7 +26,13 @@ De GeoPackage zal een laag met polygonen (watervlakken en/of peilgebieden) bevat
 ![image](https://github.com/SiebeBosch/klimaatatlas/assets/9431285/ccbed2fb-d1c3-4e1a-8e3a-64b7080677e4)
 > Voorbeeld van een ruimtelijk geïnterpoleerde waterkwaliteitsparameter uit SOBEK: de 50-percentielwaarde van verblijftijd, geïnterpoleerd naar de watervlakken.
 
-## Klimaatdata
+## Klimaatgegevens
+
+Een van de belangrijkste factoren bij de totstandkoming van slechte waterkwaliteit is de watertemperatuur. Omdat die temperatuur sterk gerelateerd is aan de luchttemperatuur hebben we de volgende rekenregels ontwikkeld:
+
+Voor het huidige klimaat (2014) hebben we een representatieve temperatuurwaarde weggeschreven naar de shapefile met watervlakken, met behulp van de formule-editor in QGis. De volgende formule pasten we toe: CASE WHEN "type_water" = 'diep meer' THEN 23.18965607 WHEN "type_water" = 'Ondiep meer' THEN 23.18965607 WHEN "type_water" = 'kanaal' THEN 23.58543091 WHEN "type_water" = 'vaart' THEN 23.58543091 ELSE -1.4841 * "WATERDIEPT" + 25.373 END
+
+Voor klimaatscenario 2085 zijn we uitgegaan van een stijging van de temperatuur met 3.5 graden. De formule in QGis wordt dan: CASE WHEN "type_water" = 'diep meer' THEN 26.48965607 WHEN "type_water" = 'Ondiep meer' THEN 26.48965607 WHEN "type_water" = 'kanaal' THEN 27.08543091 WHEN "type_water" = 'vaart' THEN 27.08543091 ELSE -1.4841 * "WATERDIEPT" + 29.073 END
 
 ## Gebiedskenmerken
 
