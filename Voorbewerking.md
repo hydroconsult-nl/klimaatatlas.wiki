@@ -1,4 +1,4 @@
-# Introductie
+# Inleiding
 De klimaatatlas-applicatie zelf heeft een redelijk eenvoudige werking: op basis van parameters en wegingsfactoren stellen we maatlatten samen die resulteren in een indicatie voor het risico op slechte waterkwaliteit.
 
 Maar van die parameters moeten eerst de waarden worden bepaald en weggeschreven naar het bronbestand met watervlakken en/of peilgebieden. 
