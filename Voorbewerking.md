@@ -40,5 +40,7 @@ Voor het klimaatscenario 2085 hebben we eenvoudigweg 3.5 graad opgeteld bij de h
 
 ## Gebiedskenmerken
 
+Bodemsoort en landgebruik zijn belangrijke gebiedskenmerken wanneer het gaat om de belasting van het oppervlaktewater met vermestende stoffen. 
+
 
 
