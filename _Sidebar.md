@@ -1,12 +1,12 @@
 # Menu
   1. [Home][home]
-  2. [Voorbewerking][Voorbewerking]
+  2. [Voorbewerkingen][Voorbewerkingen]
   3. [Risico-indicatoren][Risico-indicatoren]
      * [Kroos][Kroos]
      * [Zuurstofloosheid][Zuurstofloosheid]
 
 [home]: https://github.com/SiebeBosch/klimaatatlas/wiki
-[Voorbewerking]: https://github.com/SiebeBosch/klimaatatlas/wiki/Voorbewerking
+[Voorbewerkingen]: https://github.com/SiebeBosch/klimaatatlas/wiki/Voorbewerking
 [Conceptuele modellen]: https://github.com/SiebeBosch/klimaatatlas/wiki/Conceptuele-modellen
 [Workflows]: https://github.com/SiebeBosch/klimaatatlas/wiki/Workflows
 [Maatlatten]: https://github.com/SiebeBosch/klimaatatlas/wiki/Maatlatten
