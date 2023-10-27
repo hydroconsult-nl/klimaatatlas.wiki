@@ -1,12 +1,14 @@
 # Zuurstofloosheid
 Zuurstofloosheid wordt gezien als een belangrijke drijvende kracht achter vissterfte. Het risico op zuurstofloosheid berekenen we op basis van de volgende maatlatten:
 
-* Overstort
-* Temperatuur
-* Diepte
+* Overschrijdingstemperatuur
+* fractie overstortwater
 * Bodemsoort
-* Vermesting
+* Vermesting stikstof
+* vermesting fosfor
+* Diepte
 * Doodlopendheid
+* Verblijftijd
 
 ## Overstort
 
