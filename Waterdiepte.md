@@ -1,0 +1,2 @@
+De waterdiepte wordt gehaald uit het beheerregister van hoogheemraadschap van Rijnland (GIS kaartlaag "Watergangen"). De dieptes die hier in staat is de minimale diepte waar de watergang aan moet voldoen.
+Uit analyse van deze gegevens blijkt dat de werkelijk dieptes sterk kunnen afwijken. De dieptes van de meren en plassen zijn handmatig aangepast op basis van metingen en expert judgement. De werkelijke dieptes van sloten en kanalen zijn onbekend. Deze dieptes zijn daarom niet aangepast.
