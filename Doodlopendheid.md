@@ -1,0 +1,1 @@
+Een watergang is doodlopend als er aan één kant geen verbinding is met een andere watergang of inlaat/duiker/sifon. De bron van deze data is het beheerregister van het Hoogheemradschap van Rijnland. Met een FME-script zijn de doodlopende segmenten geselecteerd.
