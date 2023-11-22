@@ -1,7 +1,7 @@
 # Menu
   1. [Home][home]
   2. [Voorbewerkingen][Voorbewerkingen]
-  3. [Kaartlagen]
+  3. [Basisgegevens]
   4. [Risico-indicatoren][Risico-indicatoren]
      * [Kroos][Kroos]
      * [Zuurstofloosheid][Zuurstofloosheid]
@@ -14,4 +14,4 @@
 [Risico-indicatoren]: https://github.com/SiebeBosch/klimaatatlas/wiki/Risico-indicatoren
 [Kroos]: https://github.com/SiebeBosch/klimaatatlas/wiki/Kroos
 [Zuurstofloosheid]: https://github.com/SiebeBosch/klimaatatlas/wiki/Zuurstofloosheid
-[Kaartlagen]: https://github.com/SiebeBosch/klimaatatlas/wiki/Kaartlagen
+[Basisgegevens]: https://github.com/SiebeBosch/klimaatatlas/wiki/Basisgegevens
