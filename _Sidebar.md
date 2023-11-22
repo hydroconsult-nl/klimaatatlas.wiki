@@ -14,3 +14,4 @@
 [Risico-indicatoren]: https://github.com/SiebeBosch/klimaatatlas/wiki/Risico-indicatoren
 [Kroos]: https://github.com/SiebeBosch/klimaatatlas/wiki/Kroos
 [Zuurstofloosheid]: https://github.com/SiebeBosch/klimaatatlas/wiki/Zuurstofloosheid
+[Kaartlagen]: https://github.com/SiebeBosch/klimaatatlas/wiki/Kaartlagen
