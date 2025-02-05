@@ -31,7 +31,7 @@ graph TD;
     end
 
     subgraph Processen
-        B[HydroToolbox<br><div style='text-align:left; font-size:12px'>- percentielwaarden bepalen<br>- ruimtelijk interpoleren<br>- gebruikmakend van breaklines</div>]
+        B[HydroToolbox<br><div style='text-align:left; font-size:12px'>- percentielwaarden SOBEK-resultaat bepalen<br>- percentielwaarden ruimtelijk interpoleren<br>- gebruikmakend van breaklines<br>- resultaat wegschrijven naar watervlakken</div>]
         C[Watervlakken+<br><div style='text-align:left; font-size:12px'>- waterdiepte<br>- breedte<br>- bodemsoort<br>- doodlopend<br>-T<sub>ex</sub><br>- overstortfractie<br>- concentratie Stikstof<br>- concentratie Fosfor</div>]
         F[Klimaatatlas]
         H[QGIS<br><div style='text-align:left; font-size:12px'>- T<sub>ex</sub>= afh diepte, klimaat</div>]
