@@ -24,7 +24,7 @@ graph TD;
     I -->|Input| F[Klimaatatlas]
     
     subgraph Gegevensbronnen
-        A["Watervlakken<br><div style='text-align:left; font-size:12px'>- waterdiepte<br>- breedte<br>- bodemsoort</div>"]
+        A["Watervlakken<br><div style='text-align:left; font-size:12px'>- waterdiepte<br>- breedte<br>- bodemsoort<br>- doodlopend</div>"]
         D[SOBEK-model<br><div style='text-align:left; font-size:12px'>- overstortfractie<br>- concentratie stikstof<br>- concentratie fosfor</div>]
         E[Excel<br><div style='text-align:left; font-size:12px'>- temperatuurreeksen</div>]
         J[Shapefiles<br><div style='text-align:left; font-size:12px'>- toestroomgebieden<br>- centroïdes WQ-segmenten</div>]
