@@ -11,7 +11,6 @@ graph TD;
     
     A[Watervlakken] -->|Input| B[HydroToolbox]
     B -->|Verwerkt| C[Watervlakken+]
-    A -->|Input| D[SOBEK-model]
     D -->|Data| C
     E[Temperatuurreeks] -->|Input| C
     C -->|Input| F[Klimaatatlas]
