@@ -9,10 +9,11 @@ De software bestaat uit een verzameling aan tools en scripts. In deze Wiki legge
 ```mermaid
 graph TD;
     
-    A[Watervlakken] -->|Input| B[HydroToolbox]
+    A[Watervlakken] -->|Data| C
     B -->|Verwerkt| C[Watervlakken+]
-    D -->|Data| C
+    D -->|Input| B[HydroToolbox]
     E[Temperatuurreeks] -->|Input| H[QGIS]
+    H[QGIS]-->C[Watervlakken+]
     C -->|Input| F[Klimaatatlas]
     F -->|Output| G[Watervlakken Resultaten]
     
@@ -30,7 +31,7 @@ graph TD;
     end
 
     subgraph Output
-       G["Watervlakken Resultaten<br>- Resultaat rekenregels<br>- Deelresultaat per maatlat"]
+       G["Watervlakken Resultaten<br><div style='text-align:left; font-size:12px'>- resultaat rekenregels<br>- deelresultaat per maatlat</div>"]
     end
 ```
 
