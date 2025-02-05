@@ -39,6 +39,12 @@ graph TD;
        G["Watervlakken<br><div style='text-align:left; font-size:12px'>- eindoordeel rekenregels<br>- aandeel per maatlat</div>"]
     end
 ```
+Terminologie:
+
+* [Hydrotoolbox](https://hydrotoolbox.hydromodelsuite.com/): desktop-applicatie van Hydroconsult. Deze applicatie leest waterkwaliteitsresultaten uit SOBEK, interpoleert ze ruimtelijk en schrijft kentallen van de uitkomsten weg naar de watervlakkenkaart. Hiermee wordt de watervlakkenkaart verrijkt met extra data, die weer gebruikt kan worden in de rekenregels. De functionaliteiten zijn beschikbaar in de Community-edition van HydroToolbox.
+
+* Klimaatatlas: de desktop-applicatie die we in deze repository beheren. Hij neemt een watervlakkenkaart met attribuutdata als input, samen met rekenregels uit een JSON-bestand. Het resulterende oordeel bij iedere rekenregel wordt weer weggeschreven naar de watervlakkenkaart.
+
 
 
 ## Team
