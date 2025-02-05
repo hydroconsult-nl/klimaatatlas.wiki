@@ -19,7 +19,7 @@ graph TD;
     subgraph Data Sources
         A["Watervlakken<br><div style='text-align:left; font-size:12px'>- waterdiepte<br>- breedte<br>- bodemsoort</div>"]
         D[SOBEK-model<br><div style='text-align:left; font-size:12px'>- overstortfractie<br>- concentratie stikstof<br>- concentratie fosfor</div>]
-        E[Temperatuurreeks]
+        E[Excel<br><div style='text-align:left; font-size:12px'>- temperatuurreeksen</div>]
     end
 
     subgraph Processen
