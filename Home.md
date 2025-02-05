@@ -15,23 +15,25 @@ graph TD;
     E[Temperatuurreeks] -->|Input| H[QGIS]
     H[QGIS]-->C[Watervlakken+]
     C -->|Input| F[Klimaatatlas]
-    F -->|Output| G[Watervlakken Resultaten]
+    F -->G[Watervlakken Resultaten]
+    I -->|Input| F[Klimaatatlas]
     
-    subgraph Data Sources
+    subgraph Gegevensbronnen
         A["Watervlakken<br><div style='text-align:left; font-size:12px'>- waterdiepte<br>- breedte<br>- bodemsoort</div>"]
         D[SOBEK-model<br><div style='text-align:left; font-size:12px'>- overstortfractie<br>- concentratie stikstof<br>- concentratie fosfor</div>]
         E[Excel<br><div style='text-align:left; font-size:12px'>- temperatuurreeksen</div>]
     end
 
     subgraph Processen
-        B[HydroToolbox]
-        C[Watervlakken+]
+        B[HydroToolbox<br><div style='text-align:left; font-size:12px'>- percentielwaarden<br>- ruimtelijke interpolatie<br>- gebruikmakend van breaklines</div>]
+        C[Watervlakken+<br><div style='text-align:left; font-size:12px'>- waterdiepte<br>- breedte<br>- bodemsoort<br>-T<sub>ex</sub><br>- overstortfractie<br>- concentratie N<br>- concentratie P</div>]
         F[Klimaatatlas]
         H[QGIS<br><div style='text-align:left; font-size:12px'>- Tex= afh diepte, klimaat</div>]
+        I[Rekenregels]
     end
 
-    subgraph Output
-       G["Watervlakken Resultaten<br><div style='text-align:left; font-size:12px'>- resultaat rekenregels<br>- deelresultaat per maatlat</div>"]
+    subgraph Resultaten
+       G["Watervlakken<br><div style='text-align:left; font-size:12px'>- eindoordeel rekenregels<br>- deelresultaat per maatlat</div>"]
     end
 ```
 
