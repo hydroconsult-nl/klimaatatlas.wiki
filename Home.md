@@ -26,7 +26,7 @@ graph TD;
         B[HydroToolbox]
         C[Watervlakken+]
         F[Klimaatatlas]
-        H[QGIS]
+        H[QGIS<br><div style='text-align:left; font-size:12px'>- T~ex~=f(diepte, klimaat)</div>]
     end
 
     subgraph Output
