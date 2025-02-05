@@ -5,6 +5,7 @@ Deze Wiki beschrijft de werking van het software-instrumentarium wat door het Ho
 Dit instrumentarium kan worden gebruikt om in te schatten wat de impact is van klimaatverandering op de waterkwaliteit, maar ook om bij ingrepen in het watersysteem, bijvoorbeeld door nieuwbouwprojecten, te bepalen of aanvullende maatregelen nodig zijn om een goede waterkwaliteit te kunnen (blijven) garanderen. Hiermee sluit het Hoogheemraadschap met dit project aan op De Nieuwe Omgevingswet, die op 1 januari 2024 is ingegaan.
 
 De software bestaat uit een verzameling aan tools en scripts. In deze Wiki leggen we de werking ervan uit en werken we een aantal workflows uit waarmee het risico op slechte waterkwaliteit in kaart kan worden gebracht.
+
 ```mermaid
 graph TD;
     
