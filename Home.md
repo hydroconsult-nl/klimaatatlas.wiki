@@ -17,7 +17,7 @@ graph TD;
     F -->|Output| G[Watervlakken Resultaten]
 
     subgraph Data Sources
-        A[Watervlakken<br>-waterdiepte<br>-breedte<br>-bodemsoort]
+        A["Watervlakken<br><div style='text-align:left; font-size:12px'>- waterdiepte<br>- breedte<br>- bodemsoort</div>"]
         D[SOBEK-model]
         E[Temperatuurreeks]
     end
