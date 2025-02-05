@@ -6,6 +6,35 @@ Dit instrumentarium kan worden gebruikt om in te schatten wat de impact is van k
 
 De software bestaat uit een verzameling aan tools en scripts. In deze Wiki leggen we de werking ervan uit en werken we een aantal workflows uit waarmee het risico op slechte waterkwaliteit in kaart kan worden gebracht.
 
+```mermaid
+graph TD;
+    
+    A[Watervlakken (.gpkg)] -->|Input| B[HydroToolbox]
+    B -->|Verwerkt| C[Watervlakken (.gpkg) met extra gegevens]
+    A -->|Input| D[SOBEK-model]
+    D -->|Data| C
+    E[Temperatuurreeks] -->|Input| C
+    C -->|Input| F[Klimaatatlas]
+    F -->|Output| G[Watervlakken (.gpkg) met resultaten]
+
+    subgraph Data Sources
+        A
+        D
+        E
+    end
+
+    subgraph Processen
+        B
+        C
+        F
+    end
+
+    subgraph Output
+        G
+    end
+```
+
+
 ## Team
 Bij de ontwikkeling zijn betrokken:
 * Jorrit Timmers (Hoogheemraadschap; projectleider)
