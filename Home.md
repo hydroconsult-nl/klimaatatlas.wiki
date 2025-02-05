@@ -9,7 +9,7 @@ De software bestaat uit een verzameling aan tools en scripts. In deze Wiki legge
 ```mermaid
 graph TD;
     
-    A[Watervlakken<br>-waterdiepte<br>-breedte<br>-bodemsoort] -->|Input| B[HydroToolbox]
+    A[Watervlakken] -->|Input| B[HydroToolbox]
     B -->|Verwerkt| C[Watervlakken+]
     D -->|Data| C
     E[Temperatuurreeks] -->|Input| C
@@ -17,7 +17,7 @@ graph TD;
     F -->|Output| G[Watervlakken Resultaten]
 
     subgraph Data Sources
-        A[Watervlakken]
+        A[Watervlakken<br>-waterdiepte<br>-breedte<br>-bodemsoort]
         D[SOBEK-model]
         E[Temperatuurreeks]
     end
