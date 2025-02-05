@@ -6,6 +6,9 @@ Dit instrumentarium kan worden gebruikt om in te schatten wat de impact is van k
 
 De software bestaat uit een verzameling aan tools en scripts. In deze Wiki leggen we de werking ervan uit en werken we een aantal workflows uit waarmee het risico op slechte waterkwaliteit in kaart kan worden gebracht.
 
+## Flowchart
+Het hele proces om te komen tot een inschatting van het risico op slechte waterkwaliteit vatten we samen in de onderstaande flowchart.
+
 ```mermaid
 graph TD;
     
