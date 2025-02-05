@@ -12,10 +12,10 @@ graph TD;
     A[Watervlakken] -->|Input| B[HydroToolbox]
     B -->|Verwerkt| C[Watervlakken+]
     D -->|Data| C
-    E[Temperatuurreeks] -->|Input| C
+    E[Temperatuurreeks] -->|Input| H[QGIS]
     C -->|Input| F[Klimaatatlas]
     F -->|Output| G[Watervlakken Resultaten]
-
+    
     subgraph Data Sources
         A["Watervlakken<br><div style='text-align:left; font-size:12px'>- waterdiepte<br>- breedte<br>- bodemsoort</div>"]
         D[SOBEK-model<br><div style='text-align:left; font-size:12px'>- overstortfractie<br>- concentratie stikstof<br>- concentratie fosfor</div>]
@@ -26,6 +26,7 @@ graph TD;
         B[HydroToolbox]
         C[Watervlakken+]
         F[Klimaatatlas]
+        H[QGIS]
     end
 
     subgraph Output
