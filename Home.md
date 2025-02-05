@@ -30,7 +30,7 @@ graph TD;
     end
 
     subgraph Output
-        G["Watervlakken Resultaten\n- Resultaat rekenregels\n- Resultaat individuele maatlatten"]
+       G["Watervlakken Resultaten<br>- Resultaat rekenregels<br>- Resultaat individuele maatlatten"]
     end
 ```
 
