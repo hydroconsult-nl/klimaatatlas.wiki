@@ -29,11 +29,11 @@ graph TD;
         C[Watervlakken+<br><div style='text-align:left; font-size:12px'>- waterdiepte<br>- breedte<br>- bodemsoort<br>-T<sub>ex</sub><br>- overstortfractie<br>- concentratie N<br>- concentratie P</div>]
         F[Klimaatatlas]
         H[QGIS<br><div style='text-align:left; font-size:12px'>- Tex= afh diepte, klimaat</div>]
-        I[Rekenregels]
+        I[Rekenregels<br><div style='text-align:left; font-size:12px'>- JSON-bestand</div>]
     end
 
     subgraph Resultaten
-       G["Watervlakken<br><div style='text-align:left; font-size:12px'>- eindoordeel rekenregels<br>- deelresultaat per maatlat</div>"]
+       G["Watervlakken<br><div style='text-align:left; font-size:12px'>- eindoordeel rekenregels<br>- aandeel per maatlat</div>"]
     end
 ```
 
