@@ -31,8 +31,8 @@ graph TD;
     end
 
     subgraph Processen
-        B[HydroToolbox<br><div style='text-align:left; font-size:12px'>- percentielwaarden<br>- ruimtelijke interpolatie<br>- gebruikmakend van breaklines</div>]
-        C[Watervlakken+<br><div style='text-align:left; font-size:12px'>- waterdiepte<br>- breedte<br>- bodemsoort<br>- doodlopend<br>-T<sub>ex</sub><br>- overstortfractie<br>- concentratie N<br>- concentratie P</div>]
+        B[HydroToolbox<br><div style='text-align:left; font-size:12px'>- percentielwaarden bepalen<br>- ruimtelijk interpoleren<br>- gebruikmakend van breaklines</div>]
+        C[Watervlakken+<br><div style='text-align:left; font-size:12px'>- waterdiepte<br>- breedte<br>- bodemsoort<br>- doodlopend<br>-T<sub>ex</sub><br>- overstortfractie<br>- concentratie Stikstof<br>- concentratie Fosfor</div>]
         F[Klimaatatlas]
         H[QGIS<br><div style='text-align:left; font-size:12px'>- T<sub>ex</sub>= afh diepte, klimaat</div>]
         I[Rekenregels<br><div style='text-align:left; font-size:12px'>- JSON-bestand</div>]
